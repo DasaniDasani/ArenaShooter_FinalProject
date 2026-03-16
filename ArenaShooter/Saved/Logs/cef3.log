@@ -1,0 +1,10 @@
+[1344:25148:0315/211835.946:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[1344:25148:0315/211836.013:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[1344:25148:0315/211848.277:ERROR:usb_descriptors.cc(119)] Failed to parse configuration descriptor.
+[1344:25148:0315/211850.292:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[1344:25148:0315/211850.293:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[1344:25148:0315/211850.293:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[1344:25148:0315/211850.293:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[1344:31620:0315/211850.530:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[9952:21636:0315/212100.989:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[9952:21636:0315/212100.989:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
